@@ -1,0 +1,4 @@
+interface:
+  display_name: "banshanyao-image"
+  short_description: "Extract reusable image-generation prompts from reference images"
+  default_prompt: "Use $banshanyao-image to analyze my uploaded image and produce a high-fidelity positive prompt and negative prompt."
