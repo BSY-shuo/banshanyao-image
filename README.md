@@ -35,7 +35,3 @@
 - [SKILL.md](skills/banshanyao-image/SKILL.md) · 技能入口、分析流程和输出规范
 - [agents/openai.yaml](skills/banshanyao-image/agents/openai.yaml) · Codex 显示名称和默认调用提示
 - [references/](skills/banshanyao-image/references/) · 通用视觉分析框架、分类指南和插画风格指南
-
-## 来源与许可证
-
-本技能源自 [wuyoscar/GPT-Image2-Skill 的 get-prompt-from-image](https://github.com/wuyoscar/GPT-Image2-Skill/tree/main/skills/get-prompt-from-image)，沿用 [MIT 许可证](LICENSE)。
